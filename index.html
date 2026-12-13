@@ -225,9 +225,113 @@
         </div>
       </div>
     </section>
-    <!-- PART 3: REGISTRATION SECTION GOES HERE -->
+    <section id="register" class="section register-section" aria-labelledby="register-title">
+      <div class="container">
+        <div class="register-card">
+          <header class="register-header">
+            <h2 id="register-title">Register for Kigali Builders Summit 2027</h2>
+            <p class="register-subtitle">
+              Lock in your pass for two days of engineering workshops, keynotes, and live demos in Kigali.
+            </p>
+          </header>
+
+          <form class="register-form" action="#register" method="post">
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                placeholder="e.g. Aline Mukamana"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="aline@company.rw"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div class="form-group form-group--full">
+              <label for="role-company">Role / Company</label>
+              <input
+                type="text"
+                id="role-company"
+                name="roleCompany"
+                placeholder="e.g. Senior Frontend Engineer, Kigali Labs"
+                autocomplete="organization"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="ticket-tier">Ticket Tier</label>
+              <select id="ticket-tier" name="ticketTier" required>
+                <option value="" disabled selected>Select a ticket tier</option>
+                <option value="student">Student Pass — 15,000 RWF</option>
+                <option value="builder">Builder Pass — 45,000 RWF</option>
+                <option value="startup-team">Startup Team Pass — 120,000 RWF</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="preferred-track">Preferred Track</label>
+              <select id="preferred-track" name="preferredTrack" required>
+                <option value="" disabled selected>Select a track</option>
+                <option value="full-stack">Full-Stack Web Systems</option>
+                <option value="applied-ai">Applied AI &amp; Data</option>
+                <option value="startup-product">Startup Product Engineering</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary register-submit">Complete Registration</button>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- PART 3: FOOTER GOES HERE -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">KigaliBuilders<span>27</span></a>
+          <p class="footer-tagline">
+            Where East Africa's Engineers &amp; Founders Ship Together. Two days of production systems, AI workflows, and hands-on workshops in Kigali.
+          </p>
+        </div>
+
+        <nav class="footer-column" aria-label="Footer navigation">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#tracks">Tracks</a></li>
+            <li><a href="#tickets">Tickets</a></li>
+            <li><a href="#register">Register</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-column">
+          <h3>Venue &amp; Contact</h3>
+          <address class="footer-contact">
+            <p>Kigali Convention Centre</p>
+            <p>Oct 14&ndash;15, 2027 &bull; Kigali, Rwanda</p>
+            <p><a href="mailto:info@kigalibuilders.rw">info@kigalibuilders.rw</a></p>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2027 Kigali Builders Summit. All rights reserved.</p>
+        <p>Built by Kigali's Engineering Community</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
